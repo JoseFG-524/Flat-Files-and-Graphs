@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PlanificadorDomiciliario/PlanificadorDomiciliario.csproj" />
+  <Project Path="RutaDomiciliario.App/RutaDomiciliario.App.csproj" />
+  <Project Path="RutaDomiciliario.Core/RutaDomiciliario.Core.csproj" />
+</Solution>
